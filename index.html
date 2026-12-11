@@ -301,7 +301,7 @@ form.addEventListener('submit',e=>{e.preventDefault();const ok=Object.keys(rules
  location.href=href});
 
 /* ---------- Coding profiles ---------- */
-/* Set your usernames here, e.g. leetcode:'your-username' */
+/* Set your usernames here*/
 const HANDLES={leetcode:'',hackerrank:''};
 const CODING=[{k:'leetcode',n:'LeetCode',d:'Data structures and algorithms practice.',u:h=>`https://leetcode.com/u/${encodeURIComponent(h)}/`},{k:'hackerrank',n:'HackerRank',d:'Problem solving and skill certifications practice.',u:h=>`https://www.hackerrank.com/profile/${encodeURIComponent(h)}`}];
 $('#coding').innerHTML=CODING.map(c=>{const h=HANDLES[c.k],inner=`<p class="tag inline-block">Coding practice</p><h4 class="font-head font-bold text-xl mt-4">${c.n}</h4><p class="mut mt-2">${c.d}</p><p class="mt-4 text-sm font-semibold ${h?'ac':'mut'}">${h?'View profile':'Profile link coming soon'}</p>`;
